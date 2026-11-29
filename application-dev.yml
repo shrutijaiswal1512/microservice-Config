@@ -1,7 +1,7 @@
 
 spring:
   application:
-    name:  config-default
+    name:  config-dev
 eureka:
   instance:
     prefer-ip-addres: true
